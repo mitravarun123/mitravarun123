@@ -112,6 +112,33 @@
 
 ---
 
+## 📄 Research & Publications
+
+> Papers I have authored, co-authored, or currently working on.
+
+---
+
+### 📝 Under Review / In Progress
+
+| # | Title | Topic | Status | Link |
+|---|-------|-------|--------|------|
+| 1 | Benchmarking Modern Sequence Models: A Comparative Study of Transformer, RWKV, and RetNet on TinyStories | Sequence Model Architectures · NLP · Efficient ML | 🔄 In Progress | Coming Soon |
+
+---
+
+### 📬 How to Cite My Work
+
+```bibtex
+@article{gogulapati2025benchmarking,
+  title     = {Benchmarking Modern Sequence Models: A Comparative 
+               Study of Transformer, RWKV, and RetNet on TinyStories},
+  author    = {Gogulapati, MitraVarun},
+  year      = {2025},
+  note      = {Manuscript in preparation}
+}
+```
+---
+
 ### ✍️ Dev Quote of the Day
 
 <div align="center">
